@@ -1,0 +1,10 @@
+REVIEW PACKET (second agent)
+
+given to the reviewer:
+  reports/export.py
+
+not reviewed:
+  reports/views.py
+  tests/test_export.py
+
+verdict: PASS, for the file given
