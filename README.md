@@ -42,6 +42,7 @@ It works best when the auditor is a separate session from the builder, so that i
 |---|---|
 | `skills/agent-report-audit/SKILL.md` | The skill |
 | `examples/example-audit.md` | A short, made-up example of a report and its audit |
+| `examples/demo-project/` | The small demo project from the video: a report with mistakes in it, to audit yourself |
 | `LICENSE` | MIT licence |
 
 ## Limits
